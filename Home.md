@@ -20,7 +20,7 @@ Di bawah ini adalah "work flow" bagi Anda yang ingin berkontribusi dalam projek 
 `git merge master-repo/master`
 
 # Proses Pekerjaan Anda
-1. Lakukan [[proses sinkronisasi|Proses Sinkronisasi]] jika ada perubahan di master-repo.
+1. Lakukan [Proses Sinkronisasi](#proses-sinkronisasi) jika ada perubahan di master-repo.
 2. Pastikan Anda di branch master pada local-repo.  
 `git checkout master`
 3. Buat branch baru untuk melakukan pengembangan yang akan Anda kerjakan.  
