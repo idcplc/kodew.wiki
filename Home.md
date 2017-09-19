@@ -29,7 +29,7 @@ Di bawah ini adalah "work flow" bagi Anda yang ingin berkontribusi dalam projek 
 Lakukan commit pada branch baru Anda.
 
 # Proses Submit dan Pull Request
-1. Lakukan [proses sinkronisasi] jika ada perubahan di master-repo.
+1. Lakukan [Proses Sinkronisasi](#proses-sinkronisasi) jika ada perubahan di master-repo.
 2. Gabungkan branch master pada local-repo dengan branch baru Anda.  
 `git merge nama_branch_baru`  
 **pastikan tidak ada konflik pada proses merge, jika ada, perbaiki dan jangan lupa konsultasi untuk didiskusikan.** 
