@@ -4,7 +4,7 @@ Di bawah ini adalah "work flow" bagi Anda yang ingin berkontribusi dalam projek 
 1. Fork repositori idcplc-bible (master-repo) ke akun git Anda (origin).
 2. Clone origin ke komputer Anda (local-repo).  
 `git clone alamat_git_repositori_fork_anda`
-3. Tambahkan alamat master-repo (https://github.com/idcplc/idcplc-bible.git) ke dalam daftar remote local-repo.  
+3. Tambahkan alamat master-repo [idcplc-bible GitHub](https://github.com/idcplc/idcplc-bible.git) ke dalam daftar remote local-repo.  
 `git remote add master-repo https://github.com/idcplc/idcplc-bible.git`
 4. Pastikan apakah daftar remote dalam local-repo Anda terdapat master-repo. (_opsional_)  
 `git remote -v`
